@@ -37,7 +37,7 @@
     });
   });
 
-  // Quiz buttons already carry the answer key in the WordPress export.
+  
   document.querySelectorAll('.io-memory').forEach((quiz) => {
     const options = Array.from(quiz.querySelectorAll('button.io-choice'));
     if (!options.length) return;
