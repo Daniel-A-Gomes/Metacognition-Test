@@ -971,10 +971,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid #8db8ff !important; o
 .choice-feedback.is-correct { color: #76f0b0; }
 .choice-feedback.is-wrong { color: #ffaaaa; }
 .story-reset-note { color: rgba(255,255,255,.68); font: 500 .95rem/1.5 system-ui, sans-serif; }
-.home-placeholder { min-height: 100vh; }
-.home-placeholder .archive-masthead { padding-top: 150px; }
-.home-placeholder .archive-story-grid { padding-top: 40px; }
-.home-note { display: inline-flex; padding: .45rem .8rem; border: 1px solid rgba(141,184,255,.35); border-radius: 999px; color: #a9c7ff; font: 600 .85rem/1.2 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+.home-archive { min-height: 100vh; }
+.home-archive .archive-masthead { padding-top: 150px; }
+.home-archive .archive-story-grid { padding-top: 40px; }
 @media (max-width: 760px) {
   .apple-nav { height: 52px; }
   .nav-container { padding: 0 12px; }
@@ -1014,11 +1013,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid #8db8ff !important; o
   padding-block: .08em .12em;
   overflow: visible;
 }
-.home-placeholder .archive-masthead {
+.home-archive .archive-masthead {
   padding-top: clamp(150px, 18vh, 190px);
   padding-bottom: 76px;
 }
-.home-placeholder .archive-story-grid {
+.home-archive .archive-story-grid {
   padding-top: 56px;
 }
 .rocket-module {
