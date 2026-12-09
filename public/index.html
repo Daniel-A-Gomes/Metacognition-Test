@@ -15,8 +15,8 @@
     <ul class="nav-links">
       <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
       <li class="nav-item has-dropdown">
-        <a class="nav-link" href="#stories" aria-haspopup="true">Stories <span class="chevron" aria-hidden="true"></span></a>
-        <ul class="dropdown-menu">
+        <button class="nav-link nav-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="story-nav-dropdown">Stories <span class="chevron" aria-hidden="true"></span></button>
+        <ul class="dropdown-menu" id="story-nav-dropdown">
           <li><a href="/x/">x =</a></li>
           <li><a href="/the-side-youll-never-be-on/">The Side You’ll Never Be On</a></li>
           <li><a href="/signal-planet/">The Holo-Reviewer</a></li>
@@ -30,9 +30,9 @@
 <div class="global-starfield" aria-hidden="true"></div>
 <div class="story-archive-page home-placeholder">
   <header class="archive-masthead">
-   <p class="home-note"> </p> 
+    <p class="home-note">Front page under redesign</p>
     <h1 class="archive-title-main">STEM Through Sci-Fi</h1>
-   <!--<p class="archive-desc">The original landing page is being replaced. The existing stories and contact page are available below.</p>--> 
+    <p class="archive-desc">The original landing page is being replaced. The existing stories and contact page are available below.</p>
   </header>
   <section id="stories" class="archive-story-grid" aria-label="Stories">
     <a class="archive-card card-eq" href="/x/"><span class="card-planet-tag">Equation / New Amsterdam</span><h2 class="card-story-title">x =</h2><p class="card-story-sub">An interactive story about self-monitoring and identity.</p><span class="card-story-meta">Metacognition · choices</span></a>

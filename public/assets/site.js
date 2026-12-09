@@ -4,6 +4,37 @@
     element.classList.toggle('is-visible', visible);
   };
 
+  // Keep the story menu usable by mouse, keyboard, and touch.
+  const storyMenus = Array.from(document.querySelectorAll('.nav-item.has-dropdown'));
+  const closeMenus = (except = null) => {
+    storyMenus.forEach((menu) => {
+      if (menu === except) return;
+      menu.classList.remove('is-open');
+      menu.querySelector('.nav-toggle')?.setAttribute('aria-expanded', 'false');
+    });
+  };
+  storyMenus.forEach((menu) => {
+    const toggle = menu.querySelector('.nav-toggle');
+    toggle?.addEventListener('click', () => {
+      const open = !menu.classList.contains('is-open');
+      closeMenus(menu);
+      menu.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('.dropdown-menu a').forEach((link) => {
+      link.addEventListener('click', () => closeMenus());
+    });
+  });
+  document.addEventListener('click', (event) => {
+    if (!event.target.closest('.nav-item.has-dropdown')) closeMenus();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const openMenu = document.querySelector('.nav-item.has-dropdown.is-open');
+    closeMenus();
+    openMenu?.querySelector('.nav-toggle')?.focus();
+  });
+
   // Branching stories: show the selected narrative branch, then the common
   // continuation and the next unlocked decision.
   document.querySelectorAll('.eq-btn[data-choice-id], .cw-btn[data-choice-id]').forEach((button) => {
@@ -37,7 +68,7 @@
     });
   });
 
-  
+  // Quiz buttons already carry the answer key in the WordPress export.
   document.querySelectorAll('.io-memory').forEach((quiz) => {
     const options = Array.from(quiz.querySelectorAll('button.io-choice'));
     if (!options.length) return;

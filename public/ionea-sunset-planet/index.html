@@ -14,19 +14,19 @@
   <div id="progressBar" style="background: linear-gradient(to right, #7c3aed, #06b6d4);"></div>
 </div>
 
-<nav class="apple-nav">
+<nav class="apple-nav" aria-label="Main navigation">
   <div class="nav-container">
     <ul class="nav-links">
+      <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
       <li class="nav-item has-dropdown">
-        <span class="nav-link">Stories <span class="chevron"></span></span>
-        <ul class="dropdown-menu">
+        <button class="nav-link nav-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="story-nav-dropdown">Stories <span class="chevron" aria-hidden="true"></span></button>
+        <ul class="dropdown-menu" id="story-nav-dropdown">
           <li><a href="/x/">x =</a></li>
-          <li><a href="/the-side-youll-never-be-on/">The Side You'll Never Be On</a></li>
-          <li><a href="/signal-planet/">THE HOLO-REVIEWER</a></li>
+          <li><a href="/the-side-youll-never-be-on/">The Side You’ll Never Be On</a></li>
+          <li><a href="/signal-planet/">The Holo-Reviewer</a></li>
           <li><a href="/ionea-sunset-planet/">Ionea Sunset Planet</a></li>
         </ul>
       </li>
-      <li class="nav-item"><a class="nav-link" href="/#stories">Home</a></li>
       <li class="nav-item"><a class="nav-link" href="/contact/">Contact Us</a></li>
     </ul>
   </div>
